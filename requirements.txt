@@ -1,0 +1,34 @@
+# LLM Orchestration Pipeline - Dependencies
+# Python 3.11+
+
+# LLM APIs
+openai>=1.0.0
+anthropic>=0.7.0
+google-generativeai>=0.3.0
+
+# Orchestration
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-anthropic>=0.1.0
+
+# Vector databases (optional)
+pinecone-client>=2.2.0
+# weaviate-client>=3.24.0
+
+# API Server
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-asyncio>=0.21.0
+
+# Linting
+flake8>=6.1.0
+black>=23.9.0
+

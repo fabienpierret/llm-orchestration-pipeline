@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  llm-orchestrator:
+    build: .
+    container_name: llm-orchestration-pipeline
+    environment:
+      - PYTHONPATH=/app
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
+    volumes:
+      - ./documents:/app/documents
+      - ./output:/app/output
+    command: python examples/basic_usage.py
+
