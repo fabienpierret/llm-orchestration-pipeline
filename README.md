@@ -1,6 +1,6 @@
-# LLM Orchestration Pipeline
+# LLM Integration Pipeline
 
-**Production-ready LLM orchestration system with multi-model support, prompt engineering, and RAG (Retrieval Augmented Generation). Demonstrates AI/ML orchestration capabilities for 2025 job market.**
+**Production-ready system for integrating and managing multiple Large Language Models (GPT-4, Claude, Gemini) with advanced prompt engineering and RAG (Retrieval Augmented Generation). Demonstrates API integration, prompt optimization, and LLM system architecture skills for 2025 job market.**
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
 [![Tests](https://github.com/fabienpierret/llm-orchestration-pipeline/workflows/CI/badge.svg)](https://github.com/fabienpierret/llm-orchestration-pipeline/actions)
@@ -13,11 +13,11 @@
 LLM Orchestration Pipeline is a production-ready system for orchestrating multiple Large Language Models (LLMs) including GPT-4, Claude, and Gemini. It demonstrates advanced prompt engineering, RAG capabilities, and multi-model orchestration - key skills for AI/ML roles in 2025.
 
 **Key Highlights** :
-- ✅ **Multi-LLM Support** : Orchestrates GPT-4, Claude, Gemini
-- ✅ **Prompt Engineering** : Advanced prompt optimization and management
-- ✅ **RAG (Retrieval Augmented Generation)** : Document retrieval and context injection
-- ✅ **Model Comparison** : Compare outputs from multiple LLMs
-- ✅ **Production-Ready** : Error handling, retry logic, rate limiting
+- ✅ **Multi-LLM Integration** : Integrates GPT-4, Claude, and Gemini APIs with unified interface
+- ✅ **Prompt Engineering** : Advanced prompt optimization, templates, and few-shot learning
+- ✅ **RAG (Retrieval Augmented Generation)** : Document ingestion, vector search, and context injection
+- ✅ **Model Comparison** : Compare and evaluate outputs from multiple LLMs
+- ✅ **Production-Ready** : Error handling, retry logic, rate limiting, cost tracking
 
 ---
 
@@ -66,11 +66,11 @@ LLM Orchestration Pipeline is a production-ready system for orchestrating multip
 
 ## 🚀 Key Features
 
-### **1. Multi-LLM Orchestration**
-- Support for GPT-4, Claude, Gemini
+### **1. Multi-LLM API Integration**
+- Integration with OpenAI, Anthropic, and Google APIs
 - Unified interface for all models
 - Model comparison and selection
-- Fallback mechanisms
+- Fallback mechanisms and error handling
 
 ### **2. Prompt Engineering**
 - Prompt templates and management
